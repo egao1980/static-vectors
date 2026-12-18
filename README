@@ -1,3 +1,13 @@
+egao1980 fork, kept only for cl-stack. The stack's static-vectors package
+(cl-stack-systems imports/static-vectors) is built from branch cl-stack:
+sionescu/static-vectors v1.9.3 plus sionescu/static-vectors#44 (commits
+34506d5 "Free static vectors when initialization fails" and d427b33
+"add Miser support", unchanged). Version 1.9.3.1.
+
+When #44 is merged: point the import at the upstream commit, publish,
+bump the cl-stack pins, then archive this fork.
+Tracking: egao1980/cl-stack-systems#159.
+
                            A few use notes
 
 CAVEAT: On some implementations, the GC takes care of deallocating the
